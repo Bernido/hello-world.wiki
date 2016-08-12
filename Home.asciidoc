@@ -1,0 +1,6 @@
+Welcome to the hello-world wiki!
+
+This is the first wiki page for the hello-world project.
+I will write it using Python language.
+
+2016-08-12 11:05:05 UTC8
